@@ -1,7 +1,7 @@
 # Vocal Finder
 
 Vocal Finder is a Streamlit search prototype for discovering existing acapella,
-isolated-vocal, and vocal-stem versions of songs on YouTube and across the web.
+isolated-vocal, and vocal-stem versions of songs on YouTube.
 It does not separate, download, extract, or verify audio.
 
 ## Technology
@@ -9,7 +9,6 @@ It does not separate, download, extract, or verify audio.
 - Python 3.10+
 - Streamlit
 - YouTube Data API v3
-- Brave Search API
 - SQLite
 - RapidFuzz
 - python-dotenv
@@ -28,15 +27,13 @@ python -m pip install -r requirements.txt
 
 ```env
 YOUTUBE_API_KEY=your_youtube_api_key
-BRAVE_API_KEY=your_brave_api_key
 ```
 
-You can obtain:
-- A YouTube API key from Google Cloud Console by enabling YouTube Data API v3.
-- A Brave API key from the Brave Search API dashboard.
+Obtain a YouTube API key from Google Cloud Console after enabling YouTube Data
+API v3. Searches require this key.
 
-Both keys are optional when only testing the interface, but searches require the
-key for each selected provider.
+The app remains usable without the key, but it will display a configuration
+message instead of results.
 
 ## Run
 
@@ -45,7 +42,7 @@ streamlit run app.py
 ```
 
 Open the local URL printed by Streamlit. Search by song title, artist, song and
-artist, or a YouTube URL. Use All, YouTube, or Web to choose providers.
+artist, or a YouTube URL. The search provider is YouTube.
 
 ## Project structure
 

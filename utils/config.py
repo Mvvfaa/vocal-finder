@@ -10,7 +10,6 @@ from dotenv import load_dotenv
 @dataclass(frozen=True)
 class Config:
     youtube_api_key: str
-    brave_api_key: str
     database_path: str
 
 
@@ -19,6 +18,5 @@ def get_config() -> Config:
     project_root = Path(__file__).resolve().parent.parent
     return Config(
         youtube_api_key=os.getenv("YOUTUBE_API_KEY", "").strip(),
-        brave_api_key=os.getenv("BRAVE_API_KEY", "").strip(),
         database_path=str(project_root / "vocal_finder.db"),
     )
