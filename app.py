@@ -159,6 +159,8 @@ elif page == "About":
 
         This prototype does not extract vocals, separate tracks or verify audio. Results
         marked "Likely vocal-only" are classified only from title and description text.
+
+        made by Muhammad Mustafa Nauman · [GitHub](https://github.com/Mvvfaa/vocal-finder)
         """
     )
 else:
